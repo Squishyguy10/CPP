@@ -15,13 +15,23 @@
             "environment": [],
             "externalConsole": false,
             "MIMode": "gdb",
-            "miDebuggerPath": "C:\\Tools\\Mingw-w64\\mingw64\\bin\\gdb.exe",
-            "preLaunchTask": "Mingw-w64 C++ Build",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+            "preLaunchTask": "C++: Compile Current File",
             "setupCommands": [
                 {
                     "description": "Enable pretty-printing for debug",
                     "text": "-enable-pretty-printing",
                     "ignoreFailures": true
+                },
+                {
+                    "description": "Stop on segmentation faults to show the call stack",
+                    "text": "-interpreter-exec console \"handle SIGSEGV stop print nopass\"",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Print the backtrace in the Debug Console",
+                    "text": "-interpreter-exec console \"source D:/Code/CPP/.vscode/gdbinit\"",
+                    "ignoreFailures": false
                 }
             ]
         }

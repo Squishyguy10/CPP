@@ -2,21 +2,33 @@
 using namespace std;
         
 int main() {
-    int n, m = 0, arr[5] = {}; cin >> n;
-    for(int i = 0; i < n; i++) {
-        for(int j = 0; j < 5; j++) {
-            char c; cin >> c;
-            if(c == 'Y') arr[j]++;
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    string a, b;
+    cin >> a >> b;
+
+    string s = a + "$" + b;
+    int failure[s.length()];
+    failure[0] = 0;
+    int j = 1;
+    int l = 0;
+    while(j < s.length()) {
+        if(s[j] == s[l]) {
+            l++;
+            failure[j] = l;
+            j++;
+        }
+        else if(l > 0) {
+            l = failure[l-1];
+        }
+        else {
+            failure[j] = 0;
+            j++;
         }
     }
 
-    for(int i = 0; i < 5; i++) m = max(m, arr[i]);
-
-    vector<int> outp;
-    for(int i = 0; i < 5; i++) if(m == arr[i]) outp.push_back(i);
-
-    for(int i = 0; i < outp.size()-1; i++) cout << outp[i] << ',';
-    cout << outp.back() << '\n';
+    cout << a + b.substr(failure[s.length()-1]);
 
     return 0;
 }

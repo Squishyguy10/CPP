@@ -7,10 +7,13 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "intelliSenseMode": "${default}",
-            "compilerPath": "C:\\Tools\\Mingw-w64\\mingw64\\bin\\g++.exe",
+            "includePath": [
+                "${workspaceFolder}"
+            ],
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerPath": "C:\\msys64\\ucrt64\\bin\\g++.exe",
             "cStandard": "c11",
-            "cppStandard": "c++14"
+            "cppStandard": "gnu++23"
         }
     ],
     "version": 4

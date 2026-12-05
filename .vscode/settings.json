@@ -72,5 +72,8 @@
         "typeindex": "cpp",
         "typeinfo": "cpp"
     },
-    "C_Cpp.errorSquiggles": "enabled"
+    "C_Cpp.errorSquiggles": "enabled",
+    "github.copilot.enable": {
+        "*": false
+    }
 }

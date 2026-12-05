@@ -46,6 +46,8 @@ tramp
 *.swp
 *.swo
 
+/Advent of Code/**/inputs/
+
 # Mac
 .DS_Store
 ._*
