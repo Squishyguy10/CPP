@@ -1,5 +1,0 @@
-set pagination off
-define hook-stop
-    printf "\n--- Backtrace ---\n"
-    bt 20
-end
