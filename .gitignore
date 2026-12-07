@@ -51,6 +51,8 @@ tramp
 # Mac
 .DS_Store
 ._*
+*.out
+*.out.dSYM/
 
 .gitignore
 /.vscode/
