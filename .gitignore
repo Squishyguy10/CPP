@@ -52,3 +52,5 @@ tramp
 .DS_Store
 ._*
 
+.gitignore
+.vscode/
